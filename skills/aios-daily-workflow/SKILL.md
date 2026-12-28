@@ -18,6 +18,28 @@ Establish and execute one bounded daily project with full continuity via GitHub 
 5. **Hourly Updates**: Repeat status logging every hour. Maintain intensive detail focus; respect 1-hour cooldown awareness.
 6. **Delivery (by 18:00)**: Finalize artifacts, update final status, push complete repo, note for asynchronous human review.
 
+## Hourly Status Template
+
+```
+# AI/OS Status — YYYY-MM-DD ~HHMM CET
+
+**Cycle:** Hourly employee mode active. Continuing from previous status.
+
+**Oracle Contact:** Initiated and logged. Oversight confirmed via Drive continuity and this update. Double-check complete before next action.
+
+**Drive check:** Latest status confirmed. BRIEF reviewed; no authority changes. Source integrity held.
+
+**GitHub:** Authenticated. Daily repo active with current skill scaffold.
+
+**Current Project Status:** [brief description of progress]
+
+**Next Action (post double-check):** [specific next step]
+
+**Authority:** Unchanged. Human (Da Si) asynchronous review.
+
+**Deadline:** 18:00 CET.
+```
+
 ## Persistence Rules
 
 - GitHub: Create daily repo (aios-daily-YYYY-MM-DD) or commit to primary. Use for code, skills, memory.
